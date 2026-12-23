@@ -1,0 +1,7 @@
+.DS_Store
+.build/
+DerivedData/
+xcuserdata/
+Config/Local.xcconfig
+__pycache__/
+Pruebas/salida/

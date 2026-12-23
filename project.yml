@@ -1,0 +1,74 @@
+# Especificación de XcodeGen. Tras cambiarla:  xcodegen generate
+name: RutaMoto
+options:
+  deploymentTarget: { iOS: "17.0" }
+  developmentLanguage: es
+  createIntermediateGroups: true
+configFiles:
+  Debug: Config/RutaMoto.xcconfig
+  Release: Config/RutaMoto.xcconfig
+packages:
+  OpenCfMotoKit: { path: Packages/OpenCfMotoKit }
+targets:
+  RutaMoto:
+    type: application
+    platform: iOS
+    sources:
+      - App
+      - { path: LICENSE, buildPhase: resources }
+      - { path: NOTICE, buildPhase: resources }
+      - { path: LICENSES/Apache-2.0.txt, buildPhase: resources }
+    dependencies:
+      - { package: OpenCfMotoKit, product: OpenCfMotoCore }
+      - { package: OpenCfMotoKit, product: OpenCfMotoApple }
+      - { package: OpenCfMotoKit, product: OpenCfMotoAppModel }
+    info:
+      path: Config/Info.plist
+      properties:
+        CFBundleDisplayName: RutaMoto
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDevelopmentRegion: es
+        CFBundleLocalizations: [es]
+        LSRequiresIPhoneOS: true
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIBackgroundModes: [location, audio]
+        UIRequiresPersistentWiFi: true
+        ITSAppUsesNonExemptEncryption: false
+        NSCameraUsageDescription: "RutaMoto usa la cámara para leer el código QR del tablero de tu moto."
+        NSLocationWhenInUseUsageDescription: "RutaMoto usa tu ubicación, también con el iPhone bloqueado durante un viaje, para mostrar el mapa y los giros en el tablero. Para buscar lugares y rutas envía posiciones a servicios basados en OpenStreetMap."
+        NSLocalNetworkUsageDescription: "RutaMoto se comunica con el tablero de tu moto por su Wi-Fi para mostrar el mapa."
+        NSBonjourServices: [_EasyConn._tcp]
+        LSSupportsOpeningDocumentsInPlace: false
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Recorrido GPX
+            LSHandlerRank: Alternate
+            LSItemContentTypes: [com.topografix.gpx]
+        UTImportedTypeDeclarations:
+          - UTTypeIdentifier: com.topografix.gpx
+            UTTypeDescription: Recorrido GPX
+            UTTypeConformsTo: [public.xml]
+            UTTypeTagSpecification:
+              public.filename-extension: [gpx]
+              public.mime-type: [application/gpx+xml]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(PREFIJO_ID).rutamoto
+        SWIFT_VERSION: "5.0"
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        ENABLE_USER_SCRIPT_SANDBOXING: YES
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_ENTITLEMENTS: Config/$(VARIANTE).entitlements
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: $(inherited) $(CONDICION_$(VARIANTE))
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+schemes:
+  RutaMoto:
+    build: { targets: { RutaMoto: all } }
+    run: { config: Release }
+    archive: { config: Release }

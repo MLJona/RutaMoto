@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Valores comunes. Los tuyos van en Config/Local.xcconfig (ver Local.xcconfig.example).
+PREFIJO_ID = com.ejemplo
+DEVELOPMENT_TEAM =
+
+// free: cuenta gratuita de Apple. Te unes al Wi-Fi de la moto desde Ajustes.
+// full: cuenta de pago (99 USD/año). La app se une sola.
+VARIANTE = free
+CONDICION_free = OCM_NO_HOTSPOT
+CONDICION_full =
+
+#include? "Local.xcconfig"

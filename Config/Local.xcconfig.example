@@ -1,0 +1,7 @@
+// Copia este archivo como Config/Local.xcconfig y pon tus datos.
+// El Team ID aparece en Xcode ▸ Settings ▸ Accounts; también puedes elegir el equipo en Xcode.
+DEVELOPMENT_TEAM = ABCDE12345
+// Un identificador que sea solo tuyo.
+PREFIJO_ID = com.tunombre
+// free o full
+VARIANTE = free

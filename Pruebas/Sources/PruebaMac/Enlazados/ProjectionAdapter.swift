@@ -1,0 +1,1 @@
+../../../../App/Servicios/ProjectionAdapter.swift

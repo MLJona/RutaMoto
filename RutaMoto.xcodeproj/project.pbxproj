@@ -1,0 +1,536 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		160A83988F61BA65266C01F4 /* WifiAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DB6FE0394A56AE0623CD883 /* WifiAdapter.swift */; };
+		1E01D4166E52BFF416316196 /* CamaraQR.swift in Sources */ = {isa = PBXBuildFile; fileRef = 060A2A26CE9F70E54923326F /* CamaraQR.swift */; };
+		1EB551EB474FC08D26FE3E97 /* HojaMoto.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6639CD4DBE9C6AB33320A9D2 /* HojaMoto.swift */; };
+		1FF86771F8EFDBA02D96E97C /* LocationAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38A6457BFDA265E4C2EB0147 /* LocationAdapter.swift */; };
+		3B587B5015DECBB358D3DAEB /* Tarjetas.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6B076B52DF1BD3A2417C05B /* Tarjetas.swift */; };
+		3EA32DF263785E64C828D580 /* NOTICE in Resources */ = {isa = PBXBuildFile; fileRef = F7EBE46DBDCA5DD7B7E0198F /* NOTICE */; };
+		50C22389238D7340868364B9 /* HandlebarAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 923D36D051DCAAF2A5AA83DA /* HandlebarAdapter.swift */; };
+		522774A9AA6DC3964F94475E /* QRScannerViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61FECB8AA392E6B2388B9579 /* QRScannerViews.swift */; };
+		54A8D52D980BC90A191B35C7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CCB58A4C5A5A5C2D660BEEE5 /* Assets.xcassets */; };
+		5CD3060828A93ABC74B5AD4E /* PantallaPrincipal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5748D16C83FC48066337372B /* PantallaPrincipal.swift */; };
+		71B1383CC95B351DBA22D0C6 /* MapaRuta.swift in Sources */ = {isa = PBXBuildFile; fileRef = 847C14EF0269801682852CEA /* MapaRuta.swift */; };
+		73C1CC4A5BB4EDD7054C1CE1 /* Apache-2.0.txt in Resources */ = {isa = PBXBuildFile; fileRef = C36888658288421D23A0EF34 /* Apache-2.0.txt */; };
+		788B7C667E0A88376AA3D3E4 /* Raiz.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07917F579DEBB9BEBCF094ED /* Raiz.swift */; };
+		8A2B42B64251F0FF7416BEE1 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 939FB1C4AA8119DE6AF58B0C /* Theme.swift */; };
+		90090DA00707AD65DCA48531 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 407EC17B227846050FB5CC11 /* PrivacyInfo.xcprivacy */; };
+		9CD6FC6999355094CEECDABB /* Textos.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AF076B5956AA1F9EC5C5257 /* Textos.swift */; };
+		A1CC4D052E61C17E099B3FC5 /* MapaVectorial.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA5349DED0BDCDE588424315 /* MapaVectorial.swift */; };
+		A2642E5EEA68E4E57A342D08 /* MirrorAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3405E09F52A544D7BB491E6E /* MirrorAdapter.swift */; };
+		A2773CCA4F4320C5F7CCBB25 /* DisenoTablero.swift in Sources */ = {isa = PBXBuildFile; fileRef = 575D8D337690405859A4068B /* DisenoTablero.swift */; };
+		A345F00A47B1697E08C24E15 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 3FB54164B4168F599E5C4C65 /* LICENSE */; };
+		A592E8FF883ADD74E13AEEB4 /* IOSSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCD8C6E16C4E3CB9864DDC31 /* IOSSystem.swift */; };
+		A932B8662642FC6173727903 /* OpenCfMotoCore in Frameworks */ = {isa = PBXBuildFile; productRef = 1C0C46F1FE14EE6D2FC477FA /* OpenCfMotoCore */; };
+		AA5BCABA719DED368EBE77E6 /* OpenCfMotoAppModel in Frameworks */ = {isa = PBXBuildFile; productRef = AE90FFA702A05B8D47ADFF75 /* OpenCfMotoAppModel */; };
+		B537D10DC8CB7745A1254169 /* TeselaVectorial.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8185683EC657195C3A1DAD06 /* TeselaVectorial.swift */; };
+		C2EE53CC7602FCB1D437D77D /* BatteryMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DFC9EF581044043C100DE4A /* BatteryMonitor.swift */; };
+		C8C3237674316C9C7C8AF17B /* NavigateSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CDD344092276CD76B1D74AC /* NavigateSupport.swift */; };
+		D81D7BA4DC434AD0AD7A67A6 /* HojaVincular.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DA8DAAA7E7E5E2A2FF4FFBC /* HojaVincular.swift */; };
+		D88A7988EA198D4C5DC40A9F /* HojaTablero.swift in Sources */ = {isa = PBXBuildFile; fileRef = 479794F6971946FC7D6A0558 /* HojaTablero.swift */; };
+		EB5475959E4C58BEFC33AA12 /* OpenCfMotoApple in Frameworks */ = {isa = PBXBuildFile; productRef = 40287F3672065235BBCDACC9 /* OpenCfMotoApple */; };
+		ED6855869AFC6E64547D0B20 /* ProjectionAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 793433142C0D291DB67283B7 /* ProjectionAdapter.swift */; };
+		F2AB2CF2801A1EF8CFC2EC46 /* RutaMotoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8850B6D9810320DDD9A2A66 /* RutaMotoApp.swift */; };
+		F44E3DBD905A7102908EF8C0 /* SpeechAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67F6BCB35C87DB987CC4EBC1 /* SpeechAdapter.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		060A2A26CE9F70E54923326F /* CamaraQR.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CamaraQR.swift; sourceTree = "<group>"; };
+		06CA7B103EDA9B205AB703A8 /* OpenCfMotoKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = OpenCfMotoKit; path = Packages/OpenCfMotoKit; sourceTree = SOURCE_ROOT; };
+		07917F579DEBB9BEBCF094ED /* Raiz.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Raiz.swift; sourceTree = "<group>"; };
+		0DB6FE0394A56AE0623CD883 /* WifiAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WifiAdapter.swift; sourceTree = "<group>"; };
+		2AF076B5956AA1F9EC5C5257 /* Textos.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Textos.swift; sourceTree = "<group>"; };
+		3405E09F52A544D7BB491E6E /* MirrorAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MirrorAdapter.swift; sourceTree = "<group>"; };
+		38A6457BFDA265E4C2EB0147 /* LocationAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationAdapter.swift; sourceTree = "<group>"; };
+		3CDD344092276CD76B1D74AC /* NavigateSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigateSupport.swift; sourceTree = "<group>"; };
+		3FB54164B4168F599E5C4C65 /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
+		407EC17B227846050FB5CC11 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		479794F6971946FC7D6A0558 /* HojaTablero.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HojaTablero.swift; sourceTree = "<group>"; };
+		50081E411644C3CEC9A1D7D2 /* RutaMoto.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = RutaMoto.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5748D16C83FC48066337372B /* PantallaPrincipal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PantallaPrincipal.swift; sourceTree = "<group>"; };
+		575D8D337690405859A4068B /* DisenoTablero.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisenoTablero.swift; sourceTree = "<group>"; };
+		61FECB8AA392E6B2388B9579 /* QRScannerViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRScannerViews.swift; sourceTree = "<group>"; };
+		6639CD4DBE9C6AB33320A9D2 /* HojaMoto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HojaMoto.swift; sourceTree = "<group>"; };
+		67F6BCB35C87DB987CC4EBC1 /* SpeechAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechAdapter.swift; sourceTree = "<group>"; };
+		6DFC9EF581044043C100DE4A /* BatteryMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryMonitor.swift; sourceTree = "<group>"; };
+		793433142C0D291DB67283B7 /* ProjectionAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectionAdapter.swift; sourceTree = "<group>"; };
+		8185683EC657195C3A1DAD06 /* TeselaVectorial.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeselaVectorial.swift; sourceTree = "<group>"; };
+		847C14EF0269801682852CEA /* MapaRuta.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapaRuta.swift; sourceTree = "<group>"; };
+		8DA8DAAA7E7E5E2A2FF4FFBC /* HojaVincular.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HojaVincular.swift; sourceTree = "<group>"; };
+		923D36D051DCAAF2A5AA83DA /* HandlebarAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandlebarAdapter.swift; sourceTree = "<group>"; };
+		939FB1C4AA8119DE6AF58B0C /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		AA5349DED0BDCDE588424315 /* MapaVectorial.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapaVectorial.swift; sourceTree = "<group>"; };
+		C36888658288421D23A0EF34 /* Apache-2.0.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Apache-2.0.txt"; sourceTree = "<group>"; };
+		CCB58A4C5A5A5C2D660BEEE5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D8850B6D9810320DDD9A2A66 /* RutaMotoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RutaMotoApp.swift; sourceTree = "<group>"; };
+		E56EE68B1B6BB815B4DDA15C /* RutaMoto.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = RutaMoto.xcconfig; sourceTree = "<group>"; };
+		E6B076B52DF1BD3A2417C05B /* Tarjetas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tarjetas.swift; sourceTree = "<group>"; };
+		F7EBE46DBDCA5DD7B7E0198F /* NOTICE */ = {isa = PBXFileReference; path = NOTICE; sourceTree = "<group>"; };
+		FCD8C6E16C4E3CB9864DDC31 /* IOSSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSSystem.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DFF01EEDF2C03C6FEF0EF257 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A932B8662642FC6173727903 /* OpenCfMotoCore in Frameworks */,
+				EB5475959E4C58BEFC33AA12 /* OpenCfMotoApple in Frameworks */,
+				AA5BCABA719DED368EBE77E6 /* OpenCfMotoAppModel in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		152F0EBF105D5B1E2AEA21F2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				50081E411644C3CEC9A1D7D2 /* RutaMoto.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4685FC85D88AFF462CDD72E0 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				06CA7B103EDA9B205AB703A8 /* OpenCfMotoKit */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		62277CBE9EA7170BDE191D14 /* Servicios */ = {
+			isa = PBXGroup;
+			children = (
+				6DFC9EF581044043C100DE4A /* BatteryMonitor.swift */,
+				060A2A26CE9F70E54923326F /* CamaraQR.swift */,
+				923D36D051DCAAF2A5AA83DA /* HandlebarAdapter.swift */,
+				FCD8C6E16C4E3CB9864DDC31 /* IOSSystem.swift */,
+				38A6457BFDA265E4C2EB0147 /* LocationAdapter.swift */,
+				3405E09F52A544D7BB491E6E /* MirrorAdapter.swift */,
+				793433142C0D291DB67283B7 /* ProjectionAdapter.swift */,
+				D8850B6D9810320DDD9A2A66 /* RutaMotoApp.swift */,
+				67F6BCB35C87DB987CC4EBC1 /* SpeechAdapter.swift */,
+				0DB6FE0394A56AE0623CD883 /* WifiAdapter.swift */,
+			);
+			path = Servicios;
+			sourceTree = "<group>";
+		};
+		83DBB79CD23650CFC1ABFD24 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				E56EE68B1B6BB815B4DDA15C /* RutaMoto.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		8B8F4F7E8D50D252C21D1AED /* Tablero */ = {
+			isa = PBXGroup;
+			children = (
+				575D8D337690405859A4068B /* DisenoTablero.swift */,
+				AA5349DED0BDCDE588424315 /* MapaVectorial.swift */,
+				8185683EC657195C3A1DAD06 /* TeselaVectorial.swift */,
+			);
+			path = Tablero;
+			sourceTree = "<group>";
+		};
+		9C11B740FE578929CBA873D4 = {
+			isa = PBXGroup;
+			children = (
+				3FB54164B4168F599E5C4C65 /* LICENSE */,
+				F7EBE46DBDCA5DD7B7E0198F /* NOTICE */,
+				D30B9F4DEC3A9C64BECF6D31 /* App */,
+				83DBB79CD23650CFC1ABFD24 /* Config */,
+				E9C077C2FC1356A59287522D /* LICENSES */,
+				4685FC85D88AFF462CDD72E0 /* Packages */,
+				152F0EBF105D5B1E2AEA21F2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B5665294DCD5523BCE331F84 /* Recursos */ = {
+			isa = PBXGroup;
+			children = (
+				CCB58A4C5A5A5C2D660BEEE5 /* Assets.xcassets */,
+				407EC17B227846050FB5CC11 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Recursos;
+			sourceTree = "<group>";
+		};
+		C3F067838E5711B227024899 /* Compartido */ = {
+			isa = PBXGroup;
+			children = (
+				3CDD344092276CD76B1D74AC /* NavigateSupport.swift */,
+				61FECB8AA392E6B2388B9579 /* QRScannerViews.swift */,
+				939FB1C4AA8119DE6AF58B0C /* Theme.swift */,
+			);
+			path = Compartido;
+			sourceTree = "<group>";
+		};
+		D30B9F4DEC3A9C64BECF6D31 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C3F067838E5711B227024899 /* Compartido */,
+				D6311A5A09A4E2438DAAD861 /* Pantallas */,
+				B5665294DCD5523BCE331F84 /* Recursos */,
+				62277CBE9EA7170BDE191D14 /* Servicios */,
+				8B8F4F7E8D50D252C21D1AED /* Tablero */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D6311A5A09A4E2438DAAD861 /* Pantallas */ = {
+			isa = PBXGroup;
+			children = (
+				6639CD4DBE9C6AB33320A9D2 /* HojaMoto.swift */,
+				479794F6971946FC7D6A0558 /* HojaTablero.swift */,
+				8DA8DAAA7E7E5E2A2FF4FFBC /* HojaVincular.swift */,
+				847C14EF0269801682852CEA /* MapaRuta.swift */,
+				5748D16C83FC48066337372B /* PantallaPrincipal.swift */,
+				07917F579DEBB9BEBCF094ED /* Raiz.swift */,
+				E6B076B52DF1BD3A2417C05B /* Tarjetas.swift */,
+				2AF076B5956AA1F9EC5C5257 /* Textos.swift */,
+			);
+			path = Pantallas;
+			sourceTree = "<group>";
+		};
+		E9C077C2FC1356A59287522D /* LICENSES */ = {
+			isa = PBXGroup;
+			children = (
+				C36888658288421D23A0EF34 /* Apache-2.0.txt */,
+			);
+			path = LICENSES;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		22B8E0B30D0483DA60513532 /* RutaMoto */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BAA9D5263C3AB16E20E6B1C9 /* Build configuration list for PBXNativeTarget "RutaMoto" */;
+			buildPhases = (
+				13A9C091AFA31C2E47716FB6 /* Sources */,
+				F9E4041B986A6AA1DD89423E /* Resources */,
+				DFF01EEDF2C03C6FEF0EF257 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RutaMoto;
+			packageProductDependencies = (
+				1C0C46F1FE14EE6D2FC477FA /* OpenCfMotoCore */,
+				40287F3672065235BBCDACC9 /* OpenCfMotoApple */,
+				AE90FFA702A05B8D47ADFF75 /* OpenCfMotoAppModel */,
+			);
+			productName = RutaMoto;
+			productReference = 50081E411644C3CEC9A1D7D2 /* RutaMoto.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2C0565621BA854229DBB7C61 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					22B8E0B30D0483DA60513532 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 98B9733F4DE566BC1A78EA0A /* Build configuration list for PBXProject "RutaMoto" */;
+			developmentRegion = es;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				es,
+			);
+			mainGroup = 9C11B740FE578929CBA873D4;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				FE2362236609D38D538BE29A /* XCLocalSwiftPackageReference "Packages/OpenCfMotoKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 152F0EBF105D5B1E2AEA21F2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				22B8E0B30D0483DA60513532 /* RutaMoto */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F9E4041B986A6AA1DD89423E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				73C1CC4A5BB4EDD7054C1CE1 /* Apache-2.0.txt in Resources */,
+				54A8D52D980BC90A191B35C7 /* Assets.xcassets in Resources */,
+				A345F00A47B1697E08C24E15 /* LICENSE in Resources */,
+				3EA32DF263785E64C828D580 /* NOTICE in Resources */,
+				90090DA00707AD65DCA48531 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		13A9C091AFA31C2E47716FB6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C2EE53CC7602FCB1D437D77D /* BatteryMonitor.swift in Sources */,
+				1E01D4166E52BFF416316196 /* CamaraQR.swift in Sources */,
+				A2773CCA4F4320C5F7CCBB25 /* DisenoTablero.swift in Sources */,
+				50C22389238D7340868364B9 /* HandlebarAdapter.swift in Sources */,
+				1EB551EB474FC08D26FE3E97 /* HojaMoto.swift in Sources */,
+				D88A7988EA198D4C5DC40A9F /* HojaTablero.swift in Sources */,
+				D81D7BA4DC434AD0AD7A67A6 /* HojaVincular.swift in Sources */,
+				A592E8FF883ADD74E13AEEB4 /* IOSSystem.swift in Sources */,
+				1FF86771F8EFDBA02D96E97C /* LocationAdapter.swift in Sources */,
+				71B1383CC95B351DBA22D0C6 /* MapaRuta.swift in Sources */,
+				A1CC4D052E61C17E099B3FC5 /* MapaVectorial.swift in Sources */,
+				A2642E5EEA68E4E57A342D08 /* MirrorAdapter.swift in Sources */,
+				C8C3237674316C9C7C8AF17B /* NavigateSupport.swift in Sources */,
+				5CD3060828A93ABC74B5AD4E /* PantallaPrincipal.swift in Sources */,
+				ED6855869AFC6E64547D0B20 /* ProjectionAdapter.swift in Sources */,
+				522774A9AA6DC3964F94475E /* QRScannerViews.swift in Sources */,
+				788B7C667E0A88376AA3D3E4 /* Raiz.swift in Sources */,
+				F2AB2CF2801A1EF8CFC2EC46 /* RutaMotoApp.swift in Sources */,
+				F44E3DBD905A7102908EF8C0 /* SpeechAdapter.swift in Sources */,
+				3B587B5015DECBB358D3DAEB /* Tarjetas.swift in Sources */,
+				B537D10DC8CB7745A1254169 /* TeselaVectorial.swift in Sources */,
+				9CD6FC6999355094CEECDABB /* Textos.swift in Sources */,
+				8A2B42B64251F0FF7416BEE1 /* Theme.swift in Sources */,
+				160A83988F61BA65266C01F4 /* WifiAdapter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5473C5E40713C4BD23051B3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E56EE68B1B6BB815B4DDA15C /* RutaMoto.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		81380B0CE1271ABC413D80B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Config/$(VARIANTE).entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PREFIJO_ID).rutamoto";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) $(CONDICION_$(VARIANTE))";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		91233454C7A420F3694A91CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E56EE68B1B6BB815B4DDA15C /* RutaMoto.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BBC3A2F3A7978BFD4D2A55D2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Config/$(VARIANTE).entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(PREFIJO_ID).rutamoto";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) $(CONDICION_$(VARIANTE))";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		98B9733F4DE566BC1A78EA0A /* Build configuration list for PBXProject "RutaMoto" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91233454C7A420F3694A91CA /* Debug */,
+				5473C5E40713C4BD23051B3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BAA9D5263C3AB16E20E6B1C9 /* Build configuration list for PBXNativeTarget "RutaMoto" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBC3A2F3A7978BFD4D2A55D2 /* Debug */,
+				81380B0CE1271ABC413D80B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		FE2362236609D38D538BE29A /* XCLocalSwiftPackageReference "Packages/OpenCfMotoKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/OpenCfMotoKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1C0C46F1FE14EE6D2FC477FA /* OpenCfMotoCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OpenCfMotoCore;
+		};
+		40287F3672065235BBCDACC9 /* OpenCfMotoApple */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OpenCfMotoApple;
+		};
+		AE90FFA702A05B8D47ADFF75 /* OpenCfMotoAppModel */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OpenCfMotoAppModel;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 2C0565621BA854229DBB7C61 /* Project object */;
+}
