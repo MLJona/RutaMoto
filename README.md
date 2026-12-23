@@ -13,7 +13,7 @@ RutaMoto adapta [OpenCfMoto para iOS](https://github.com/Kevinparra535/opencfmot
 
 ## Ayúdanos a probar
 
-Pruébala primero **con la moto parada** y cuéntalo en [Issues](https://github.com/IDGS-903-21000468/RutaMoto/issues):
+Pruébala primero **con la moto parada** y cuéntalo en [Issues](https://github.com/MLJona/RutaMoto/issues):
 
 - Qué moto, qué iPhone y qué versión de iOS tienes.
 - Si conectó y si el mapa se ve completo.
